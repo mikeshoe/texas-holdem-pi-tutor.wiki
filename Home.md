@@ -21,6 +21,8 @@ This project runs fine on standard linux as well.  We haven't tried windows but 
 5. Press Return to show the turn card & post-turn analysis
 6. Press Return to show the river card & post-river analysis
 7. Press Return to analyze another hand or 'q' to quit
+
+
 #Project Bill of Materials
 1. Raspberry pi Zero
 2. Raspberry pi camera board
