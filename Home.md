@@ -3,11 +3,11 @@ Welcome to the texas-holdem-tutor wiki!
 All development was completed on OSX using the homebrew python 2.7 installation.  The python libraries that are shipped with OSX are out of date so homebrew seemed easier than hacking the OS packages.  
 
 #Steps to setup localhost
-1 Install homebrew - <http://brew.sh/>
+1Install homebrew - <http://brew.sh/>
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-2 Install homebrew python 
+2Install homebrew python 
     brew install python
-3 Install OpenCV & it's dependencies
+3Install OpenCV & it's dependencies
     brew tap homebrew/science
     brew install opencv
 
