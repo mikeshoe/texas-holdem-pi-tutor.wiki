@@ -12,3 +12,6 @@ All development was completed on OSX using the homebrew python 2.7 installation.
     * brew install opencv
 
 This project runs fine on standard linux as well.  We haven't tried windows but I suspect you will not run into problems as long as you are able to install an uptodate opencv package.  Everything else is standard python coding.  
+
+![](https://raw.githubusercontent.com/mikeshoe/texas-holdem-tutor/master/src/app/images/tutor-front.jpg)
+![](https://raw.githubusercontent.com/mikeshoe/texas-holdem-tutor/master/src/app/images/tutor-side.jpg)
